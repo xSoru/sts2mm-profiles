@@ -1,0 +1,892 @@
+{
+  "name": "gua",
+  "game_version": null,
+  "created_by": "xSoru",
+  "mods": [
+    {
+      "name": "AcaciaMod",
+      "version": "1.0",
+      "source": null,
+      "hash": "7d01be78472cde85b95f32a66770d96ff9775cb8298a63f539b43e88d8f83929",
+      "files": [
+        "Acacia\\Acacia.dll",
+        "Acacia\\Acacia.json",
+        "Acacia\\Acacia.pck",
+        "Acacia\\mod_image.png"
+      ],
+      "folder_name": "Acacia",
+      "mod_id": "Acacia",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/AcaciaMod_v1.0_d8c01e6b.zip",
+      "bundle_sha256": "d8c01e6b98dd98e97248663435317e85fc8e069edc3d1eb6d00c925282473e6e"
+    },
+    {
+      "name": "Act 4: Final Ascent",
+      "version": "0.1.2e",
+      "source": null,
+      "hash": "8b47f856cf3ccfc31a2675c229db81d68481e05b4c3b2242cdb81054896e853d",
+      "files": [
+        "Act 4 Final Ascent-37-0-1-2f-1775405792\\Act4FinalAscent.dll",
+        "Act 4 Final Ascent-37-0-1-2f-1775405792\\Act4FinalAscent.json",
+        "Act 4 Final Ascent-37-0-1-2f-1775405792\\Act4FinalAscent.pck"
+      ],
+      "folder_name": "Act 4 Final Ascent-37-0-1-2f-1775405792",
+      "mod_id": "Act4FinalAscent",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/Act_4__Final_Ascent_v0.1.2e_3b2b4113.zip",
+      "bundle_sha256": "3b2b4113389b086c2e7c4f0abc6788870ed5ebe49b3c28591700b4f685ffcf21"
+    },
+    {
+      "name": "AnimeWaifuSilent",
+      "version": "v0.0.0",
+      "source": null,
+      "hash": "ea289bc9470def2283e3c2c50bf426b7566dba24bda64c2a404bd795177c66d6",
+      "files": [
+        "AnimeWaifuSilent\\AnimeWaifuSilent.dll",
+        "AnimeWaifuSilent\\AnimeWaifuSilent.json",
+        "AnimeWaifuSilent\\AnimeWaifuSilent.pck"
+      ],
+      "folder_name": "AnimeWaifuSilent",
+      "mod_id": "AnimeWaifuSilent",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/AnimeWaifuSilent_v0.0.0_6832fec0.zip",
+      "bundle_sha256": "6832fec0b793a4b123311fa9624e53972dc7cf65eea33dca49e2e6a730338511"
+    },
+    {
+      "name": "BaseLib",
+      "version": "v3.1.4",
+      "source": null,
+      "hash": "99d670c49edef2644ef9c6e81356c090be72255b60a60c2cbabf3ddaa7d494fe",
+      "files": [
+        "BaseLib\\BaseLib.dll",
+        "BaseLib\\BaseLib.json",
+        "BaseLib\\BaseLib.pck"
+      ],
+      "folder_name": "BaseLib",
+      "mod_id": "BaseLib",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/BaseLib_v3.1.4_bcdc9a69.zip",
+      "bundle_sha256": "bcdc9a69b6448b60796d9a0de8c7a1daf6c1dd73d58a7831417bad2f157c6590"
+    },
+    {
+      "name": "BetterDrawing",
+      "version": "0.2.0",
+      "source": null,
+      "hash": "ad1a6112357b89fa2857e996ad8972c932c6b656be51349d377373d3d715e080",
+      "files": [
+        "BetterDrawing\\BetterDrawing.dll",
+        "BetterDrawing\\BetterDrawing.pck",
+        "BetterDrawing\\mod_manifest.json"
+      ],
+      "folder_name": "BetterDrawing",
+      "mod_id": "BetterDrawing",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/BetterDrawing_v0.2.0_120f0fbe.zip",
+      "bundle_sha256": "120f0fbea976be79bcb7a9e3e4e48a3ef1d68ff819f79c98cf8606ccdefe1c94"
+    },
+    {
+      "name": "Booba Necrobinder Mod",
+      "version": "v1.0.7",
+      "source": null,
+      "hash": "9b95a3c4635a5e2b51e963314435d0f8cf35f1ced22b213d87e82797f533cde0",
+      "files": [
+        "Booba-Necrobinder-Mod\\Booba-Necrobinder-Mod.dll",
+        "Booba-Necrobinder-Mod\\Booba-Necrobinder-Mod.json",
+        "Booba-Necrobinder-Mod\\Booba-Necrobinder-Mod.pck"
+      ],
+      "folder_name": "Booba-Necrobinder-Mod",
+      "mod_id": "Booba-Necrobinder-Mod",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/Booba_Necrobinder_Mod_v1.0.7_a3286566.zip",
+      "bundle_sha256": "a328656628559b21e988d943aec758306a2a79db2a4addab658b4bab726a1ec9"
+    },
+    {
+      "name": "Chizuru Ironclad Skin",
+      "version": "v0.1.1",
+      "source": null,
+      "hash": "920ee4cf48b278ab0c7a604665dbd1fcb306323e7cc3dbd7d1a82a84323250d6",
+      "files": [
+        "ChizuruIroncladSkin\\ChizuruIroncladSkin.dll",
+        "ChizuruIroncladSkin\\ChizuruIroncladSkin.json",
+        "ChizuruIroncladSkin\\ChizuruIroncladSkin.pck"
+      ],
+      "folder_name": "ChizuruIroncladSkin",
+      "mod_id": "ChizuruIroncladSkin",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/Chizuru_Ironclad_Skin_v0.1.1_7ad39564.zip",
+      "bundle_sha256": "7ad395647e5e8188b504e2a87bba638771cfe0bd769f98832f1bdedc0bc16bb0"
+    },
+    {
+      "name": "CyanrainSora",
+      "version": "v0.0.0",
+      "source": null,
+      "hash": "5a746abbe47e2d05430866bad3d9cf251c978a90ca78e20633d7c23dc20c6c01",
+      "files": [
+        "CyanrainSora\\CyanrainSora.dll",
+        "CyanrainSora\\CyanrainSora.json",
+        "CyanrainSora\\CyanrainSora.pck"
+      ],
+      "folder_name": "CyanrainSora",
+      "mod_id": "CyanrainSora",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/CyanrainSora_v0.0.0_81f2ef7a.zip",
+      "bundle_sha256": "81f2ef7aaaa6c011e0793e9f7e6ac46ed8af39a2d74f8a0cfff9491819bdb43a"
+    },
+    {
+      "name": "GiveGold",
+      "version": "v1.2.0",
+      "source": null,
+      "hash": "dd4b9364201283f85d193b2967c5bfe3a5aea9b744165b884cbd35e67a553714",
+      "files": [
+        "GiveGold\\GiveGold.dll",
+        "GiveGold\\GiveGold.json",
+        "GiveGold\\GiveGold.pck"
+      ],
+      "folder_name": "GiveGold",
+      "mod_id": "GiveGold",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/GiveGold_v1.2.0_13bc199e.zip",
+      "bundle_sha256": "13bc199ef61d76fbd225c21d2eb8aecd6cd81a11216a952ca1fd7da02b869819"
+    },
+    {
+      "name": "Load Order Manager / 模组加载顺序管理",
+      "version": "0.2.1",
+      "source": null,
+      "hash": "e4934f7f3e0f9ae2e7f7f2d35b8b2c790a6e24c4b788650a1dc6f2438d2cdfc2",
+      "files": [
+        "LoadOrderManager\\i18n\\de.lang",
+        "LoadOrderManager\\i18n\\en.lang",
+        "LoadOrderManager\\i18n\\es-419.lang",
+        "LoadOrderManager\\i18n\\es-ES.lang",
+        "LoadOrderManager\\i18n\\fr.lang",
+        "LoadOrderManager\\i18n\\it.lang",
+        "LoadOrderManager\\i18n\\ja.lang",
+        "LoadOrderManager\\i18n\\ko.lang",
+        "LoadOrderManager\\i18n\\pl.lang",
+        "LoadOrderManager\\i18n\\pt-BR.lang",
+        "LoadOrderManager\\i18n\\ru.lang",
+        "LoadOrderManager\\i18n\\tr.lang",
+        "LoadOrderManager\\i18n\\zhs.lang",
+        "LoadOrderManager\\i18n\\zht.lang",
+        "LoadOrderManager\\LoadOrderManager.dll",
+        "LoadOrderManager\\mod_manifest.json"
+      ],
+      "folder_name": "LoadOrderManager",
+      "mod_id": "LoadOrderManager",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/Load_Order_Manager___._v0.2.1_1d72c81e.zip",
+      "bundle_sha256": "1d72c81ece9646247cc848247083d09ee6bf4dde6d90263d4ee811d7ea0c023a"
+    },
+    {
+      "name": "LunaDelta",
+      "version": "v1.7.9",
+      "source": null,
+      "hash": "5d0fa2ad80994429d4109822bb29050ccff5a5fb82ffe90301d44e6db22b7494",
+      "files": [
+        "LunaDelta\\LunaDelta.dll",
+        "LunaDelta\\LunaDelta.json",
+        "LunaDelta\\LunaDelta.pck"
+      ],
+      "folder_name": "LunaDelta",
+      "mod_id": "LunaDelta",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/LunaDelta_v1.7.9_4f06c6ee.zip",
+      "bundle_sha256": "4f06c6eefe9bb84813bfa3c19816e702680ca790dacc2771e5618eade4440f5e"
+    },
+    {
+      "name": "MeiLinMod",
+      "version": "v0.2.5",
+      "source": null,
+      "hash": "aab559454d73602f5a1a102f37ec3171a2699ababfc4534f2b7b6493235b8f76",
+      "files": [
+        "MeiLinMod0.2.5-346-0-2-5-1778308340\\MeiLinMod.dll",
+        "MeiLinMod0.2.5-346-0-2-5-1778308340\\MeiLinMod.json",
+        "MeiLinMod0.2.5-346-0-2-5-1778308340\\MeiLinMod.pck"
+      ],
+      "folder_name": "MeiLinMod0.2.5-346-0-2-5-1778308340",
+      "mod_id": "MeiLinMod",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/MeiLinMod_v0.2.5_b4ed26ec.zip",
+      "bundle_sha256": "b4ed26ecf4b86f62ed9102eadeb93dca6c22703965a2ac14b5df80b5229f3ef5"
+    },
+    {
+      "name": "Merchant2CuteII",
+      "version": "v1.5.0",
+      "source": null,
+      "hash": "ea3800f425c8315d34fd9f1a6e967d102f5fbf8011a2503ee5804e561ff0e7f8",
+      "files": [
+        "Merchant2CuteII\\Merchant2CuteII.dll",
+        "Merchant2CuteII\\Merchant2CuteII.json",
+        "Merchant2CuteII\\Merchant2CuteII.pck"
+      ],
+      "folder_name": "Merchant2CuteII",
+      "mod_id": "Merchant2CuteII",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/Merchant2CuteII_v1.5.0_1553810c.zip",
+      "bundle_sha256": "1553810c470ea8166f3fd6c2d339797b27a84f72070993489a6169841254eeef"
+    },
+    {
+      "name": "Mesugaki_Regent",
+      "version": "0.1.1",
+      "source": null,
+      "hash": "ffefe011aebe19ae759c0750181bf4bc53157c3706b292230d46e03c229a0fd0",
+      "files": [
+        "Mesugaki_Regent_0.1.1\\Mesugaki.dll",
+        "Mesugaki_Regent_0.1.1\\Mesugaki.json",
+        "Mesugaki_Regent_0.1.1\\Mesugaki.pck"
+      ],
+      "folder_name": "Mesugaki_Regent_0.1.1",
+      "mod_id": "Mesugaki",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/Mesugaki_Regent_v0.1.1_adfff0c3.zip",
+      "bundle_sha256": "adfff0c3020682c1cb29adff6eb7ce8930ed67d814cab76dc89c80b03df9f856"
+    },
+    {
+      "name": "MinionLib",
+      "version": "0.3.5",
+      "source": null,
+      "hash": "74c3496337c80353b4826210f350aaaf1be867306b29156868fb6c344b44194a",
+      "files": [
+        "MinionLib\\MinionLib.dll",
+        "MinionLib\\MinionLib.json",
+        "MinionLib\\MinionLib.pck"
+      ],
+      "folder_name": "MinionLib",
+      "mod_id": "MinionLib",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/MinionLib_v0.3.5_e10efa26.zip",
+      "bundle_sha256": "e10efa2626ceffac5103865d977e51ab99cd106c725f7ae0b7419351be535f16"
+    },
+    {
+      "name": "MoreCardRewards",
+      "version": "v1.5.0",
+      "source": null,
+      "hash": "1ef02be22d45210309898a73e6d6a134c748579eb38cf8db4f88af1d6edbd30f",
+      "files": [
+        "MoreCardRewards\\MoreCardRewards.dll",
+        "MoreCardRewards\\MoreCardRewards.json",
+        "MoreCardRewards\\MoreCardRewards.pck"
+      ],
+      "folder_name": "MoreCardRewards",
+      "mod_id": "MoreCardRewards",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/MoreCardRewards_v1.5.0_7d88ed0e.zip",
+      "bundle_sha256": "7d88ed0e2ec5c3cf00c3c817b6354324a592765d679e7a46fd76064b11ddc8f0"
+    },
+    {
+      "name": "Multi-Hit Damage",
+      "version": "1.4",
+      "source": null,
+      "hash": "d583eb94a671ab3fa539fd256d7f031138aee4036fde42023c054545d55917fa",
+      "files": [
+        "MultiHitDamage\\mod_manifest.json",
+        "MultiHitDamage\\MultiHitDamage.dll",
+        "MultiHitDamage\\MultiHitDamage.pck"
+      ],
+      "folder_name": "MultiHitDamage",
+      "mod_id": "MultiHitDamage",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/Multi-Hit_Damage_v1.4_c4760357.zip",
+      "bundle_sha256": "c4760357b990fae4558a949335a39201e538fb93c47dc5b91c4ca9385f4d3152"
+    },
+    {
+      "name": "Mutsumi",
+      "version": "0.1.5",
+      "source": null,
+      "hash": "8b40f5c082dea3faa381ffc061141a3ac49e747dbbfa0fba5ba5e862dc2c0e0e",
+      "files": [
+        "MzmChar\\MzmChar.dll",
+        "MzmChar\\MzmChar.json",
+        "MzmChar\\MzmChar.pck",
+        "MzmChar\\MzmChar.pdb"
+      ],
+      "folder_name": "MzmChar",
+      "mod_id": "MzmChar",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/Mutsumi_v0.1.5_03b95b39.zip",
+      "bundle_sha256": "03b95b3937eac9d87bd88f8e48317c40a638e5950eacd0e62a6be5a5f06ecff6"
+    },
+    {
+      "name": "Ragdoll Physics",
+      "version": "1.0.1",
+      "source": null,
+      "hash": "b5fbb720e0b48fdd2a72118ac019c6830709182f563f9c5f9892b235836523d0",
+      "files": [
+        "Ragdoll Physics\\mod_manifest.json",
+        "Ragdoll Physics\\ragdoll.dll"
+      ],
+      "folder_name": "Ragdoll Physics",
+      "mod_id": "ragdoll",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/Ragdoll_Physics_v1.0.1_da159cd9.zip",
+      "bundle_sha256": "da159cd9f8763370252e736a47dab371e89c7558f84198af25e862eec2a218a3"
+    },
+    {
+      "name": "RegentCardsAnimeRework",
+      "version": "v0.6",
+      "source": null,
+      "hash": "eb9f09774d4c069a4c0c9dced8e41a263c31c42a791515efde21f25779938b29",
+      "files": [
+        "RegentCardsAnimeRework\\RegentCardsAnimeRework.dll",
+        "RegentCardsAnimeRework\\RegentCardsAnimeRework.json",
+        "RegentCardsAnimeRework\\RegentCardsAnimeRework.pck"
+      ],
+      "folder_name": "RegentCardsAnimeRework",
+      "mod_id": "RegentCardsAnimeRework",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/RegentCardsAnimeRework_v0.6_e6bbf094.zip",
+      "bundle_sha256": "e6bbf0941085d4fb4e94b8d3e8530448816069a26fedac7c0bdf35603035e9b4"
+    },
+    {
+      "name": "RouteSuggest",
+      "version": "1.11.0",
+      "source": null,
+      "hash": "b1d2228b21e56de1848ae2534d09dbf53d96133055daf5ffacab84032f2867df",
+      "files": [
+        "RouteSuggest-v1.11.0.zip-54-1-11-0-1776829629\\RouteSuggest.dll",
+        "RouteSuggest-v1.11.0.zip-54-1-11-0-1776829629\\RouteSuggest.json",
+        "RouteSuggest-v1.11.0.zip-54-1-11-0-1776829629\\RouteSuggest.pck"
+      ],
+      "folder_name": "RouteSuggest-v1.11.0.zip-54-1-11-0-1776829629",
+      "mod_id": "RouteSuggest",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/RouteSuggest_v1.11.0_b81aec9c.zip",
+      "bundle_sha256": "b81aec9c0b6a0cf2dffa220ee5e5c4087e04db3a643eedb55c17f0b7e0ab146f"
+    },
+    {
+      "name": "Ryoshu",
+      "version": "0.3.2",
+      "source": null,
+      "hash": "ed50468d597c16f150f92432872359f9ddb83c5647fba92d1aa5844bd10d04a8",
+      "files": [
+        "Ryoshu\\Ryoshu.dll",
+        "Ryoshu\\Ryoshu.json",
+        "Ryoshu\\Ryoshu.pck"
+      ],
+      "folder_name": "Ryoshu",
+      "mod_id": "Ryoshu",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/Ryoshu_v0.3.2_8aa8b6e2.zip",
+      "bundle_sha256": "8aa8b6e2a6d36c6f27184f5d416bf85a2697d0e539996949419bc2c8dfdbde6a"
+    },
+    {
+      "name": "Shadowverse Beyond Mod",
+      "version": "0.0.0.0-dev",
+      "source": null,
+      "hash": "911572d51c313138d53f5381f4bf743ecf633d1d6376b0eb563a6b38e36ab1a7",
+      "files": [
+        "shadowversebydmod\\shadowversebydmod.dll",
+        "shadowversebydmod\\shadowversebydmod.json",
+        "shadowversebydmod\\shadowversebydmod.pck",
+        "shadowversebydmod\\shadowversebydmod.pdb"
+      ],
+      "folder_name": "shadowversebydmod",
+      "mod_id": "shadowversebydmod",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/Shadowverse_Beyond_Mod_v0.0.0.0-dev_8b0db161.zip",
+      "bundle_sha256": "8b0db1617d17a08546ffa3de5a49f0140d569df34758ef60db255dfa6f0cc111"
+    },
+    {
+      "name": "silentSkin",
+      "version": "0.0.1",
+      "source": null,
+      "hash": "b137ebd5dde9fbf07adba96cf898e217d88453395dbf6a91c9ce1966819210d3",
+      "files": [
+        "silentSkin\\silentSkin\\mod_manifest.json",
+        "silentSkin\\silentSkin\\silentSkin.pck"
+      ],
+      "folder_name": "silentSkin",
+      "mod_id": "silentSkin",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/silentSkin_v0.0.1_463a5da6.zip",
+      "bundle_sha256": "463a5da6d71c84327a8298b1ef908e09223e7c7ed5c69b70866e803465f3e6f9"
+    },
+    {
+      "name": "Unlock All",
+      "version": "0.1.0",
+      "source": null,
+      "hash": "91ce75fca9214dad489aaea68ebbd2fb93f3f9b3e0f173ee2a748807f585e567",
+      "files": [
+        "SlaytheSpire2.unlockAll\\mod_manifest.json",
+        "SlaytheSpire2.unlockAll\\UnlockAllMod.dll",
+        "SlaytheSpire2.unlockAll\\UnlockAllMod.pck",
+        "SlaytheSpire2.unlockAll\\UnlockAllMod.pdb"
+      ],
+      "folder_name": "SlaytheSpire2.unlockAll",
+      "mod_id": "UnlockAllMod",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/Unlock_All_v0.1.0_c11a50a0.zip",
+      "bundle_sha256": "c11a50a072142c3d2c30d2f42a630e814e9559685cd1e41f09b5976405b56209"
+    },
+    {
+      "name": "VoiceModFramework",
+      "version": "1.0.0",
+      "source": null,
+      "hash": "0273a2f898e3f06f8d80b190fa336025dad8aea972b1d12c1df7689eccc67f37",
+      "files": [
+        "VoiceModFramework V1.11\\description.md",
+        "VoiceModFramework V1.11\\font\\BebasKai-Regular.otf",
+        "VoiceModFramework V1.11\\font\\logotypejp_mp_b_1.1.ttf",
+        "VoiceModFramework V1.11\\font\\SCDream4.otf",
+        "VoiceModFramework V1.11\\icon.png",
+        "VoiceModFramework V1.11\\mod_manifest.json",
+        "VoiceModFramework V1.11\\regent_voicepack.json",
+        "VoiceModFramework V1.11\\textures\\Bubble.png",
+        "VoiceModFramework V1.11\\voicemod.dll",
+        "VoiceModFramework V1.11\\voices_regent\\block\\こんなものか？.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\block\\効かぬ効かぬわ.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\block\\星の加護とともに！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\block\\無作法な連中だな？.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\block\\無駄だ！雑魚ども.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\block\\痛くもかゆくもないな？.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\block\\貴様ごときに傷がつけられるわけがなかろう.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\block\\雑魚の雑魚攻撃なんて効かないよ～.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\boss_start\\久々に手ごたえのありそうな相手だな！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\boss_start\\余の本気を引き出せるのはお前か？.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\boss_start\\余を試すか！いい度胸だな！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\boss_victory\\どうだ？これが余の真の力だ！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\boss_victory\\ふははは！これこそが宿命というものだ.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\boss_victory\\他の奴よりはやるみたいだが、所詮は格が違ったということだ。.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\boss_victory\\余の辞書に敗北の文字はない！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\buff\\余のきらめきがさらに増したな？.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\buff\\余の威光に気圧されたか？みじめだな.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\buff\\余の辞書に敗北はない！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\buff\\悪くないな.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card\\くらえ！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card\\はぁ！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card\\はっ.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card\\予測できぬように.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card\\余の権能を見せてやろう！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card\\余をあがめよ.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card\\塵に帰れ.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card\\晩餐の時だ！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card\\浄化！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card\\身の程をしりなさい.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card\\身の程をしれ.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_big_bang\\余の星のきらめきが見えるか？.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_big_bang\\天の光はすべて星！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_big_bang\\星々とともに歌おう.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_big_bang\\星々のもとに！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_big_bang\\星の残光すら貴様にはまぶしすぎるだろう.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_big_bang\\星辰は今揃った.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_gather_light\\余の星のきらめきが見えるか？.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_gather_light\\天の光はすべて星！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_gather_light\\星々とともに歌おう.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_gather_light\\星々のもとに！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_gather_light\\星の残光すら貴様にはまぶしすぎるだろう.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_gather_light\\星辰は今揃った.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_glow\\余の星のきらめきが見えるか？.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_glow\\天の光はすべて星！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_glow\\星々とともに歌おう.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_glow\\星々のもとに！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_glow\\星の残光すら貴様にはまぶしすぎるだろう.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_glow\\星辰は今揃った.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_hidden_cache\\余の星のきらめきが見えるか？.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_hidden_cache\\天の光はすべて星！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_hidden_cache\\星々とともに歌おう.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_hidden_cache\\星々のもとに！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_hidden_cache\\星の残光すら貴様にはまぶしすぎるだろう.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_hidden_cache\\星辰は今揃った.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_royal_gamble\\余の星のきらめきが見えるか？.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_royal_gamble\\天の光はすべて星！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_royal_gamble\\星々とともに歌おう.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_royal_gamble\\星々のもとに！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_royal_gamble\\星の残光すら貴様にはまぶしすぎるだろう.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_royal_gamble\\星辰は今揃った.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_sovereign_blade\\ソブリンブレード.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_star\\余の星のきらめきが見えるか？.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_star\\天の光はすべて星！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_star\\我が星光が空にきらめく.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_star\\我が星光が邪悪を払う！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_star\\我の力を見せてやろう.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_star\\星々とともに歌おう.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_star\\星々に貴様らの悲鳴を聞かせてやろう.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_star\\星々のもとに！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_star\\星の力を見せてやろう.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_star\\星の残光すら貴様にはまぶしすぎるだろう.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_star\\星辰は今揃った.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_star\\決定的！ 超越的！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_star\\重力子放射線！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_upgrade\\この力で雑魚どもを蹴散らしてやる！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_upgrade\\余がもっと強くなってしまうな！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_upgrade\\余の優雅さにさらに磨きがかかったな.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_venerate\\余の星のきらめきが見えるか？.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_venerate\\天の光はすべて星！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_venerate\\星々とともに歌おう.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_venerate\\星々のもとに！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_venerate\\星の残光すら貴様にはまぶしすぎるだろう.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\card_venerate\\星辰は今揃った.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\char_select\\あの男を打倒しに！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\char_select\\余と行くのか？.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\combat_start\\あぁ～ちょっとは手加減してやらんとダメかもなぁ？.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\combat_start\\いい知らせがあるなぁ？今日が貴様らの命日だ.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\combat_start\\お手並み拝見といこうか.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\combat_start\\くふふ余の前にひざまずきなさい雑魚ども.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\combat_start\\さあ、余を楽しませてくれるんだろうな.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\damage\\うぐっ...痛いではないか！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\damage\\むぅ！やったな！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\damage\\余によくも傷をつけてくれたな.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\damage\\服が汚れるではないか！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\damage\\覚えておけよ！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\damage_partial\\うっ！痛くなんかないんだからな！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\damage_partial\\なぁ！ありえん！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\damage_partial\\んぁ！雑魚の雑魚攻撃なんて聞かないんだからな！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\damage_partial\\星の加護が！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\damage_partial\\防ぎきれないなんて…！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\debuff\\うっ！不敬だぞ！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\debuff\\不快な干渉だ.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\debuff\\余の輝きが曇るではないか！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\debuff\\味な真似を...！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\debuff\\小細工を！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\debuff_apply\\ざ～こざこざこ～.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\debuff_apply\\ほらほらもっと頑張りなさい？余は退屈してるわ.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\debuff_apply\\ほら頑張れ？もうちょっとで余に勝てるかもしれないぞ？.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\debuff_apply\\姿勢が崩れたな？.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\debuff_apply\\揺らいだな？.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\defeat\\もっと頑張らないと.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\elite_start\\ほう、なかなかの面構えではないか。.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\elite_start\\余に挑もうとは、いい度胸だな？.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\elite_start\\先ほどの奴らよりはやるようだな？.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\elite_start\\星の裁きを受けよ！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\elite_victory\\これでも余に挑むには百年早かったな.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\elite_victory\\なかなかやるな？だが余の敵ではなかったな.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\elite_victory\\もう少し手応えがあると思ったんだがな？.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\elite_victory\\余に挑むには百年早かったな？.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\elite_victory\\先ほどの連中よりは手ごたえがあったな.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\idle\\くふふ、今日も余は最高だな.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\idle\\余は退屈しておるぞ.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\idle\\暇だな….ogg",
+        "VoiceModFramework V1.11\\voices_regent\\kill\\ざ～こ.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\kill\\塵へと帰ったか.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\kill\\失せよ！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\kill\\邪魔者はいなくなったな.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\kill\\雑魚め.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\low_hp\\くっ…余がここまで追い詰められるとは！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\low_hp\\余が…負けるのか…？.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\low_hp\\星々が…揺らいでいる…！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\potion_use\\これでもくらえ！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\potion_use\\ほら、薬だぞ？.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\potion_use\\ポーション！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\rest_site\\やっと休める.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\rest_site\\休憩にしよう.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\rest_site\\少し疲れたな.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\shop_buy\\ふむ、これは使えそうだな！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\shop_buy\\余にふさわしいものだな.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\shop_buy\\余の目に狂いはない.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\shop_buy\\使えそうだ.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\star_gain\\余の星のきらめきが見えるか？.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\star_gain\\天の光はすべて星！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\star_gain\\星々とともに歌おう.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\star_gain\\星々のもとに！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\star_gain\\星の残光すら貴様にはまぶしすぎるだろう.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\star_gain\\星辰は今揃った.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\subtitles_en.json",
+        "VoiceModFramework V1.11\\voices_regent\\subtitles_ja.json",
+        "VoiceModFramework V1.11\\voices_regent\\subtitles_ko.json",
+        "VoiceModFramework V1.11\\voices_regent\\subtitles_zhs.json",
+        "VoiceModFramework V1.11\\voices_regent\\treasure\\お宝だ！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\treasure\\余にふさわしいものだな.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\treasure\\余への貢ぎ物か？.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\victory\\はは！宇宙は余を中心に回っている！.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\victory\\チェックメイト！私の勝ちだな.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\victory\\余が戦ったからには当然だな？.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\victory\\塵すら残らなかったなぁ？もっと芸のあるやつはいないのか？.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\victory\\当然の勝利だな次に余を楽しませてくれるのは何なんだ.ogg",
+        "VoiceModFramework V1.11\\voices_regent\\victory\\退屈な相手だったな.ogg"
+      ],
+      "folder_name": "VoiceModFramework V1.11",
+      "mod_id": "voicemod",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/VoiceModFramework_v1.0.0_a0e304ff.zip",
+      "bundle_sha256": "a0e304ffd9505bb74a0ef6cfd3fa5237a4f07dafbf3d0abd237aa1b25d411587"
+    },
+    {
+      "name": "十六夜咲夜",
+      "version": "1.7",
+      "source": null,
+      "hash": "dc356ca5c006c9bb525d9344c68b0ccef35b8130237cb8dab889f659afaa66da",
+      "files": [
+        "Sts2ModSakuya\\TH_Sakuya.dll",
+        "Sts2ModSakuya\\TH_Sakuya.json",
+        "Sts2ModSakuya\\TH_Sakuya.pck"
+      ],
+      "folder_name": "Sts2ModSakuya",
+      "mod_id": "TH_Sakuya",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/_v1.7_ad548b29.zip",
+      "bundle_sha256": "ad548b299ef81ee944189e66f5c8a5809d49e86389a45da56854a042886dfc1c"
+    },
+    {
+      "name": "史上最好的猎手卡牌扩展 | Ultimate Silent Card Expansion",
+      "version": "0.2.1",
+      "source": null,
+      "hash": "e7c05cfecf9b7f866ce4e6844f6edac48b0cc72367dda7b2bad35c9132d936f6",
+      "files": [
+        "新增獵手卡牌\\UltimateSilentCardExpansion.dll",
+        "新增獵手卡牌\\UltimateSilentCardExpansion.json",
+        "新增獵手卡牌\\UltimateSilentCardExpansion.pck"
+      ],
+      "folder_name": "新增獵手卡牌",
+      "mod_id": "UltimateSilentCardExpansion",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/___Ultimate_Silent_Card_Expansion_v0.2.1_2037ab18.zip",
+      "bundle_sha256": "2037ab1804eb2528c5b0c67709d15275c1d62774fd8b4ab60df7eb4d0d44cfaa"
+    },
+    {
+      "name": "尖塔储君卡图娘化",
+      "version": "v0.6.0",
+      "source": null,
+      "hash": "c71de4b1f39b2176343c14b2f6f10f431f9f2ebc1c0d52fb27157a2cb6c92035",
+      "files": [
+        "RegentFemPortraits\\RegentFemPortraits.dll",
+        "RegentFemPortraits\\RegentFemPortraits.json",
+        "RegentFemPortraits\\RegentFemPortraits.pck"
+      ],
+      "folder_name": "RegentFemPortraits",
+      "mod_id": "RegentFemPortraits",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/_v0.6.0_713b0ee2.zip",
+      "bundle_sha256": "713b0ee2fffca59b24e124d013cdb16de8a9b7742c511cacf80121af0b495752"
+    },
+    {
+      "name": "帕秋莉库",
+      "version": "1.4",
+      "source": null,
+      "hash": "7729b8f9ddabe85276758cf6c0fc867842e8d6001394c4dd177b3e9ef07aecd5",
+      "files": [
+        "Patchoulib\\Patchoulib.dll",
+        "Patchoulib\\Patchoulib.json",
+        "Patchoulib\\Patchoulib.pck"
+      ],
+      "folder_name": "Patchoulib",
+      "mod_id": "Patchoulib",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/_v1.4_853d1887.zip",
+      "bundle_sha256": "853d1887bd5e5ea1f79456f7977232bc31584d7c43f7db255f9940fb598092a3"
+    },
+    {
+      "name": "我已神化",
+      "version": "1.1.4",
+      "source": null,
+      "hash": "a672f9f14d8fec3e2f3dd21a5b40a19bdd473c8c03fb8e1fdec0e40cec32722a",
+      "files": [
+        "BetterCharacters\\BetterCharacters.dll",
+        "BetterCharacters\\BetterCharacters.json",
+        "BetterCharacters\\BetterCharacters.pck",
+        "BetterCharacters\\BetterCharacters.pdb"
+      ],
+      "folder_name": "BetterCharacters",
+      "mod_id": "BetterCharacters",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/_v1.1.4_2d2f1b89.zip",
+      "bundle_sha256": "2d2f1b89ef796f3ac9b4d190cd3a5292a98d274f4e04b0428ffa278c070e13b2"
+    },
+    {
+      "name": "更好的体验",
+      "version": "1.2",
+      "source": null,
+      "hash": "fcd15a9cdc99fd52ee6e6b61435ad8898381ac6b768924c972a963b97ec49634",
+      "files": [
+        "BetterExperience\\BetterExperience.dll",
+        "BetterExperience\\BetterExperience.json",
+        "BetterExperience\\BetterExperience.pck"
+      ],
+      "folder_name": "BetterExperience",
+      "mod_id": "BetterExperience",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/_v1.2_d57cca49.zip",
+      "bundle_sha256": "d57cca49049be0eb24dfbda2e4ccbe27d075135aaa3fa71bcde68aa102ea4df8"
+    },
+    {
+      "name": "更强的储君",
+      "version": "2.0.0",
+      "source": null,
+      "hash": "10a5b622e0848ad03b06b8253c59d2db664a3aa0ea39f4a67de40b3907b706a0",
+      "files": [
+        "ProRegent\\mod_manifest.json",
+        "ProRegent\\ProRegent.dll",
+        "ProRegent\\ProRegent.pck"
+      ],
+      "folder_name": "ProRegent",
+      "mod_id": "ProRegent",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/_v2.0.0_b589d936.zip",
+      "bundle_sha256": "b589d936bdfadde066e5fe1b4390ade4ddc9b92de138ba92ed160cc62d711ac3"
+    },
+    {
+      "name": "皮皮极速: SpeedX",
+      "version": "0.11.7",
+      "source": null,
+      "hash": "fe152522c9d030290c2db2eb3777ff3d7f835be5cb8c739df9c3e64e7da6384d",
+      "files": [
+        "SpeedX\\SpeedX.dll",
+        "SpeedX\\SpeedX.json",
+        "SpeedX\\SpeedX.pck"
+      ],
+      "folder_name": "SpeedX",
+      "mod_id": "SpeedX",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/__SpeedX_v0.11.7_ed201f26.zip",
+      "bundle_sha256": "ed201f262d19c23b169278b7a607adbd63258f4dc2f35c670a8923a0385fce4c"
+    },
+    {
+      "name": "皮皮统计: Skada",
+      "version": "1.14.4",
+      "source": null,
+      "hash": "53967b68ed6f5cf1cbe3f7ad21f3ae1127eb4eb23386a2b51feb490487f8fadd",
+      "files": [
+        "DamageMeter\\DamageMeter.dll",
+        "DamageMeter\\DamageMeter.json",
+        "DamageMeter\\DamageMeter.pck"
+      ],
+      "folder_name": "DamageMeter",
+      "mod_id": "DamageMeter",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/__Skada_v1.14.4_6d0503aa.zip",
+      "bundle_sha256": "6d0503aaf468f75f41ba12a29458ebdaf8ca34c1636bc929624b113801b6cb77"
+    },
+    {
+      "name": "皮皮配置: ModConfig",
+      "version": "0.2.3",
+      "source": null,
+      "hash": "8447e852546eb29bd058d9c49c1def0ef09f312d3e7073c7c7cb1586a5edbf8f",
+      "files": [
+        "ModConfig\\ModConfig.dll",
+        "ModConfig\\ModConfig.json",
+        "ModConfig\\ModConfig.pck"
+      ],
+      "folder_name": "ModConfig",
+      "mod_id": "ModConfig",
+      "enabled": true,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/__ModConfig_v0.2.3_efa53240.zip",
+      "bundle_sha256": "efa5324066d69872e66ad6126b9ca8e72b3d823cc816da1762d4a422dcf55960"
+    },
+    {
+      "name": "Enchantress",
+      "version": "v0.0.0",
+      "source": null,
+      "hash": "51aa5558e57c16d9dd78e74ce10ffda62a9a82458a067be7ae4f0cc234b4195b",
+      "files": [
+        "Enchantress\\Enchantress.dll",
+        "Enchantress\\Enchantress.json",
+        "Enchantress\\Enchantress.pck"
+      ],
+      "folder_name": "Enchantress",
+      "mod_id": "Enchantress",
+      "enabled": false,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/Enchantress_v0.0.0_e5e5684f.zip",
+      "bundle_sha256": "e5e5684f2010bc1e2144e7abfb49ecfd52b360569a95601b51a0169a2bc36b65"
+    },
+    {
+      "name": "Necrobinder Card Portraits",
+      "version": "1.0.0",
+      "source": null,
+      "hash": "2746690959bc143b96b662b627251c9d18f2468e5e6d938a0488910e05acf0fd",
+      "files": [
+        "123\\cursor_fondle.png",
+        "123\\NecrobinderCardPortraits.dll",
+        "123\\NecrobinderCardPortraits.json",
+        "123\\NecrobinderCardPortraits.pck",
+        "123\\NecrobinderOstyAnimMod.dll",
+        "123\\NecrobinderOstyAnimMod.json",
+        "123\\NecrobinderOstyVisualsMod.dll",
+        "123\\NecrobinderOstyVisualsMod.json",
+        "123\\NecrobinderOstyVisualsMod.osty_combat.json",
+        "123\\NecrobinderOstyVisualsMod.pck",
+        "123\\RestSiteFondleCursorMod.dll",
+        "123\\RestSiteFondleCursorMod.json",
+        "123\\RestSiteFondleCursorMod.pck",
+        "123\\召唤物（洛伊德）尺寸编辑器.exe"
+      ],
+      "folder_name": "123",
+      "mod_id": "NecrobinderCardPortraits",
+      "enabled": false,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/Necrobinder_Card_Portraits_v1.0.0_e467abaa.zip",
+      "bundle_sha256": "e467abaae75d6ef1a51e2e89d349726274ca10cb72304dc42ca93dd9b06598b1"
+    },
+    {
+      "name": "Remilia",
+      "version": "v0.0.1",
+      "source": null,
+      "hash": "6bb5ff1e59dead8bd4179bb0834ef2ca9a829b68fe153add93ce9d236a5a32ea",
+      "files": [
+        "Remilia-630-8-1778258274\\Remilia.dll",
+        "Remilia-630-8-1778258274\\Remilia.json",
+        "Remilia-630-8-1778258274\\Remilia.pck"
+      ],
+      "folder_name": "Remilia-630-8-1778258274",
+      "mod_id": "Remilia",
+      "enabled": false,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/Remilia_v0.0.1_a4cd4ce3.zip",
+      "bundle_sha256": "a4cd4ce35e8e71beb05d2626bf9f7cb5348fdfd48ff74d7460e785114fe29f5f"
+    },
+    {
+      "name": "RitsuLib (STS2 0.103.2 compat)",
+      "version": "0.3.0",
+      "source": null,
+      "hash": "7581a1846b136e41c48c31bea4d83e1797df58228c22c695f1b3b3c8a784a108",
+      "files": [
+        "STS2.RitsuLib.Compat.0.103.2-137-0-3-0-1779418374\\compat-target.txt",
+        "STS2.RitsuLib.Compat.0.103.2-137-0-3-0-1779418374\\mod_manifest.json",
+        "STS2.RitsuLib.Compat.0.103.2-137-0-3-0-1779418374\\STS2-RitsuLib.dll",
+        "STS2.RitsuLib.Compat.0.103.2-137-0-3-0-1779418374\\STS2-RitsuLib.pdb",
+        "STS2.RitsuLib.Compat.0.103.2-137-0-3-0-1779418374\\STS2-RitsuLib.xml"
+      ],
+      "folder_name": "STS2.RitsuLib.Compat.0.103.2-137-0-3-0-1779418374",
+      "mod_id": "STS2-RitsuLib",
+      "enabled": false,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/RitsuLib_.STS2_0_103_2_compat._v0.3.0_d328e473.zip",
+      "bundle_sha256": "d328e4732da458fae065fefe73f614eef4a1958af808cf9a76101e2efbbb754a"
+    },
+    {
+      "name": "Run Table",
+      "version": "0.1.0",
+      "source": null,
+      "hash": "6c868d02f317823fefe23eef1e5ee68ac9608251dc3e64cd3cc15869389c8a5b",
+      "files": [
+        "RunTable\\mod_manifest.json",
+        "RunTable\\RunTable.dll"
+      ],
+      "folder_name": "RunTable",
+      "mod_id": "RunTable",
+      "enabled": false,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/Run_Table_v0.1.0_ccdac28a.zip",
+      "bundle_sha256": "ccdac28a4ff2c975e434e220776d315f9a69d87d04becdbb60d75f74cd15ca78"
+    },
+    {
+      "name": "塔之诗·超凡世界",
+      "version": "0.1.33",
+      "source": null,
+      "hash": "36fb72c7eb26f81c65c9d0a602496eaab30b0abb1d61dd11748e9e6a3cc34a53",
+      "files": [
+        "STSVWB\\STSVWB.dll",
+        "STSVWB\\STSVWB.json",
+        "STSVWB\\STSVWB.pck"
+      ],
+      "folder_name": "STSVWB",
+      "mod_id": "STSVWB",
+      "enabled": false,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/_v0.1.33_d9e18061.zip",
+      "bundle_sha256": "d9e1806120e575a9c6a17e6fc7fd3a8336b161a7369d5103e19cf69636c916e6"
+    },
+    {
+      "name": "漂泊者角色模组",
+      "version": "1.0",
+      "source": null,
+      "hash": "f7afb80ff1657f51aa42391373d1719ae9e03bb340568411c023fa31c5bc9aba",
+      "files": [
+        "漂泊者\\rover.dll",
+        "漂泊者\\rover.json",
+        "漂泊者\\rover.pck"
+      ],
+      "folder_name": "漂泊者",
+      "mod_id": "rover",
+      "enabled": false,
+      "bundle_url": "https://github.com/xSoru/sts2mm-profiles/releases/download/bundles/_v1.0_94792155.zip",
+      "bundle_sha256": "9479215545b72e16ccabbba3294a71a07b61946a948e5d973513b840ce5db11d"
+    }
+  ],
+  "created_at": "2026-05-23T23:33:49.439389500Z",
+  "updated_at": "2026-05-23T23:33:49.439389500Z",
+  "public": false
+}
